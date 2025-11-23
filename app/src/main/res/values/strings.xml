@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TicTacToeProdigy</string>
+
+    <style name="TttButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:background">#222B5C</item>
+    </style>
+
+</resources>
